@@ -23,7 +23,6 @@
       (deactivate {modifier_mgr deactivate_modifier mod_fakejuke})
       unlocked)
    (mod_unlockall
-      (disables (modifier_saving_feature modifier_achievements_feature))
       (activate {profile_mgr unlock_all_songs})
       (deactivate {profile_mgr relock_songs})
       unlocked)

@@ -1162,11 +1162,7 @@
    (focus chardata.btn)
    (enter
       SET_UP_GAMERTAG
-      {if_else
-         {'||'
-            {!
-               {modifier_mgr is_feature_enabled modifier_saving_feature}}
-            {profile_mgr get_all_unlocked}}
+      {if_else {! {modifier_mgr is_feature_enabled modifier_saving_feature}}
          {$this disable save.btn}
          {$this enable save.btn}}
          {unless $sd_first_entry
@@ -1185,11 +1181,7 @@
       {switch
          $component
          (save.btn
-            {if
-               {&&
-                  {modifier_mgr is_feature_enabled modifier_saving_feature}
-                  {!
-                     {profile_mgr get_all_unlocked}}}
+            {if {modifier_mgr is_feature_enabled modifier_saving_feature}
                {manual_save $player_num}})
          (load.btn
             {manual_load $player_num})

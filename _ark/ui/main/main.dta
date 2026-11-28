@@ -412,13 +412,13 @@
    (finish_load
       {with
          main_panel
-         #ifdef HX_XBOX
-         {if
-            {profile_mgr get_all_unlocked}
-            {player_match_scoreduel.btn set_state kComponentDisabled}
-            {ranked_match_scoreduel.btn set_state kComponentDisabled}
-            {ranked_match_scoreduel.btn set_showing FALSE}}
-         #else
+         #ifndef HX_XBOX
+         ;{if
+         ;   {profile_mgr get_all_unlocked}
+         ;   {player_match_scoreduel.btn set_state kComponentDisabled}
+         ;   {ranked_match_scoreduel.btn set_state kComponentDisabled}
+         ;   {ranked_match_scoreduel.btn set_showing FALSE}}
+         ;#else
          {ranked_match_scoreduel.btn set_state kComponentDisabled}
          {ranked_match_scoreduel.btn set_showing FALSE}
          #endif}
@@ -449,13 +449,13 @@
    (finish_load
       {with
          main_panel
-         #ifdef HX_XBOX
-         {if
-            {profile_mgr get_all_unlocked}
-            {player_match_tow.btn set_state kComponentDisabled}
-            {ranked_match_tow.btn set_state kComponentDisabled}
-            {ranked_match_tow.btn set_showing FALSE}}
-         #else
+         #ifndef HX_XBOX
+         ; {if
+         ;    {profile_mgr get_all_unlocked}
+         ;    {player_match_tow.btn set_state kComponentDisabled}
+         ;    {ranked_match_tow.btn set_state kComponentDisabled}
+         ;    {ranked_match_tow.btn set_showing FALSE}}
+         ;#else
          {ranked_match_tow.btn set_state kComponentDisabled}
          {ranked_match_tow.btn set_showing FALSE}
          #endif}
@@ -530,9 +530,10 @@
    main_bandcoop_panel
    MAIN_SUBSCREEN_PANEL_HANDLER
    (enter
-      {if
-         {profile_mgr get_all_unlocked}
-         {online.btn set_state kComponentDisabled}})
+      ;{if
+      ;   {profile_mgr get_all_unlocked}
+      ;   {online.btn set_state kComponentDisabled}}
+   )
    (SELECT_MSG
       {gamemode
          set_mode
