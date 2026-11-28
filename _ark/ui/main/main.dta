@@ -129,7 +129,11 @@
    (update_motd
       {motd.grp set_showing TRUE}
       {cond
-		 ({!
+       ({!
+               {modifier_mgr is_feature_enabled modifier_autosave_feature}}
+            {motd.lbl set text_token motd_noautosaving}
+            {motd.lbl set_showing TRUE})
+       ({!
                {modifier_mgr is_feature_enabled modifier_saving_feature}}
             {motd.lbl set text_token motd_nosaving}
             {motd.lbl set_showing TRUE})

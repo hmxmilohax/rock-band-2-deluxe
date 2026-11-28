@@ -1,4 +1,4 @@
-(features modifier_saving_feature modifier_achievements_feature modifier_online_feature)
+(features modifier_autosave_feature modifier_saving_feature modifier_achievements_feature modifier_online_feature)
 (modifiers
    (mod_nofail 
       unlocked)
@@ -23,6 +23,7 @@
       (deactivate {modifier_mgr deactivate_modifier mod_fakejuke})
       unlocked)
    (mod_unlockall
+      (disables (modifier_autosave_feature))
       (activate {profile_mgr unlock_all_songs})
       (deactivate {profile_mgr relock_songs})
       unlocked)

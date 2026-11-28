@@ -256,6 +256,8 @@
 #endif
 (motd_nosaving
    "Saving is currently disabled due to modifiers.")
+(motd_noautosaving
+   "Autosaving is currently disabled due to modifiers. Remember to save in the Options Menu!")
 (male
    "masculine")
 (female
@@ -1208,6 +1210,8 @@
 (h_band_hero "Band Hero")
 
 ;; Modifiers
+(modifier_autosave_feature
+   "Autosaving")
 (mod_synced_track_speeds "Sync Difficulty Speeds")
 (mod_synced_track_speeds_desc "All tracks will run at Expert speed regardless of difficulty")
 (mod_awesome_desc "Let MiloHax know that you are really awesome!")
