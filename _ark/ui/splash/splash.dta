@@ -66,7 +66,10 @@
    (update_presence TRUE)
    (videos intro)
    (enter
-   {ui goto_screen splash_screen})
+      {if {! {modifier_mgr is_modifier_active mod_introcinematic}}
+         {ui goto_screen splash_screen}
+      }
+   )
    (movie_done
       {ui goto_screen splash_screen})
    (enter

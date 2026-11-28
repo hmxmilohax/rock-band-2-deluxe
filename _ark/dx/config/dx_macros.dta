@@ -187,6 +187,7 @@
    #endif
    {if {$dxsettings get mod_autokick} {modifier_mgr activate_modifier mod_autokick}}
    {if {$dxsettings get mod_fakejuke} {modifier_mgr activate_modifier mod_fakejuke}}
+   {if {$dxsettings get mod_introcinematic} {modifier_mgr activate_modifier mod_introcinematic}}
    {set $dx_postfx {$dxsettings get dx_postfx}}
    {set $dx_noise {$dxsettings get dx_noise}}
    {set $dx_camshake {$dxsettings get dx_camshake}}
@@ -271,6 +272,7 @@
    #endif
    {dxsettings set mod_autokick {modifier_mgr is_modifier_active mod_autokick}}
    {dxsettings set mod_fakejuke {modifier_mgr is_modifier_active mod_fakejuke}}
+   {dxsettings set mod_introcinematic {modifier_mgr is_modifier_active mod_introcinematic}}
    {dxsettings set dx_postfx $dx_postfx}
    {dxsettings set dx_noise $dx_noise}
    {dxsettings set dx_camshake $dx_camshake}
